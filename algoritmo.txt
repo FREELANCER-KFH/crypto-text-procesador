@@ -1,0 +1,13 @@
+algoritmo/logica para programar el crypto procesador de texto
+
+inicio
+    0. guardar en un diccionario cada caracter individual plano con su caracter equivalente asociado (esa parte la elige usted)
+    1. mostrar mensaje de bienvenida
+    2. solicitar al usuario que digite un texto plano desde el teclado
+    3. guardar en una variable el mensaje digitado por el usuario
+    4. guardar en una lista texto dividido en caracteres individuales
+    5. verificamos si el caracter individual plano existe en el diccionario
+        5.1 si existe, sustituye el caracter plano por el caracter equivalente y lo agregamos a una nueva lista de caracteres individuales
+    6. guardamos en una variable la union de cada caracter individual (que sera el texto final (cifrado))
+    7. mostramos en pantalla el mensaje: el texto encriptado es: texto final (cifrado)
+fin
